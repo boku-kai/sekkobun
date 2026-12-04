@@ -1,0 +1,357 @@
+{
+ "id": "w185",
+ "repo": "sekkobun",
+ "repository": "https://github.com/boku-kai/sekkobun",
+ "title": "石鼓文",
+ "writer": "",
+ "script": "篆書",
+ "era": "戦国",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Shiguwen.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Shiguwen.jpg",
+   "width": 174,
+   "height": 319,
+   "license": "Public domain",
+   "artist": "obscure",
+   "credit": "rubbings of \"Inscriptions on Stone Drums\"",
+   "description": "Inscriptions on Stone Drums, \"石鼓文(Shiguwen)\".",
+   "date": "B.C.374?"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Shiguwen_Vanguard.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Shiguwen_Vanguard.jpg",
+   "width": 773,
+   "height": 1349,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "SEKKOBUN, SENPO version, NIGENSHA, TOKYO,1990",
+   "description": "Rubbing of Inscriptions on Stone Drum\"(Shiguwen)\", Opening of the inscription of !st drum of 10 drums. rubbing size 10cm hight. Mitui Museum, Tokyo, Japan",
+   "date": "1110-01-01"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%8C%8E%E7%A2%A3%E5%9B%9B%E6%9D%A1%E5%B1%8F.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%8C%8E%E7%A2%A3%E5%9B%9B%E6%9D%A1%E5%B1%8F.png",
+   "width": 1220,
+   "height": 4800,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=f7b3bd13487d48e7ba57d3a72db52845",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E5%9B%9B%E6%9D%A1%E5%B1%8F.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E5%9B%9B%E6%9D%A1%E5%B1%8F.png",
+   "width": 1330,
+   "height": 4794,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=d24ff511d05242c7a904369301cc0b10",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E5%9B%9B%E6%9D%A1%E5%B1%8F1.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E5%9B%9B%E6%9D%A1%E5%B1%8F1.png",
+   "width": 1258,
+   "height": 4798,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=a47b34b5a0964d72b7f03ba88ccea579",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "width": 2826,
+   "height": 4800,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=c151a0d49a8748b8962a1cadc1437e8a",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B41.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E5%90%B4%E6%98%8C%E7%A1%95%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B41.png",
+   "width": 2934,
+   "height": 4798,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=fe7d061d9db149ada91821a0b7c5b215",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E5%90%B4%E6%98%8C%E7%A1%95%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "width": 1366,
+   "height": 4794,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=3976fdd6ed694c258c31fd34ebb21adc",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/09.jpg",
+   "thumb": "thumbs/09.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E4%B8%B4%E7%8C%8E%E7%A2%A3%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E4%B8%B4%E7%8C%8E%E7%A2%A3%E8%BD%B4.png",
+   "width": 1322,
+   "height": 4796,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=3706c2eb60fe46db943dbf40f7afff0f",
+   "description": "",
+   "date": "1897"
+  },
+  {
+   "file": "images/10.jpg",
+   "thumb": "thumbs/10.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E4%B8%B4%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "width": 2724,
+   "height": 4798,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=5aa6982a1abc4235becf0614faaef8ab",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/11.jpg",
+   "thumb": "thumbs/11.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%90%B4%E6%98%8C%E7%A1%95%E7%AF%86%E4%B9%A6%E7%9F%B3%E9%BC%93%E6%96%87%E8%BD%B4.png",
+   "width": 2382,
+   "height": 4800,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "https://digicol.dpm.org.cn/cultural/detail?id=b7d9e89e1cd9478ea988b271fb388c06",
+   "description": "",
+   "date": ""
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1015924",
+   "title": "宋拓石鼓文",
+   "year": 1913,
+   "source": "https://dl.ndl.go.jp/pid/1015924",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1015924/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1015924/images/002.jpg",
+     "thumb": "ndl/1015924/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000002",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      512,
+      437,
+      3266,
+      2024
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/003.jpg",
+     "thumb": "ndl/1015924/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000003",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      851,
+      328,
+      2490,
+      2214
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/004.jpg",
+     "thumb": "ndl/1015924/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000004",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      529,
+      351,
+      3019,
+      2214
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/005.jpg",
+     "thumb": "ndl/1015924/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000005",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      426,
+      472,
+      2990,
+      2093
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/006.jpg",
+     "thumb": "ndl/1015924/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000006",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      581,
+      1213,
+      3007,
+      1369
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/007.jpg",
+     "thumb": "ndl/1015924/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000007",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      470,
+      430,
+      3070,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/008.jpg",
+     "thumb": "ndl/1015924/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000008",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      470,
+      430,
+      3070,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/009.jpg",
+     "thumb": "ndl/1015924/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000009",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      470,
+      430,
+      3070,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/010.jpg",
+     "thumb": "ndl/1015924/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000010",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      52,
+      408,
+      3841,
+      2041
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/011.jpg",
+     "thumb": "ndl/1015924/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000011",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      470,
+      430,
+      3070,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/012.jpg",
+     "thumb": "ndl/1015924/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000012",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      450,
+      440,
+      3150,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1015924/images/013.jpg",
+     "thumb": "ndl/1015924/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1015924/R0000013",
+     "width": 4025,
+     "height": 2820,
+     "rect": [
+      2080,
+      520,
+      1580,
+      1900
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 103,
+  "books": [
+   {
+    "book": "宋拓石鼓文 (1913 年の複製)",
+    "year": "1913",
+    "source": "https://dl.ndl.go.jp/pid/1015924",
+    "holder": "国立国会図書館",
+    "count": 103,
+    "scripts": {
+     "篆書": 103
+    }
+   }
+  ]
+ }
+}
